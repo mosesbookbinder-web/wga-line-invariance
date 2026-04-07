@@ -2,7 +2,7 @@
 
 Deterministic line invariance under minimal witness carriage. Emits replay-verifiable artifacts (SHA-256) demonstrating normalization stability, projection invariance, and admissible emission surfaces.
 
-<<<<<<< HEAD
+ HEAD
 SHA-256 (canonical witness):
 d82827ec529d28e10bcbd41f5d9de2ef7006972d7c689acdbc55585677a94af0
 =======
@@ -18,7 +18,7 @@ SHA-256 (canonical witness): d82827ec529d28e10bcbd41f5d9de2ef7006972d7c689acdbc5
 
 A linear relation is shown to remain invariant under minimal witness carriage:
 
-<<<<<<< HEAD
+ HEAD
 312y = 81x + 23
 =======
 \[
