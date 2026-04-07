@@ -1,0 +1,15 @@
+{
+  "decision_precedence": "HALT > INCOMPLETE > PASS",
+  "decision": "PASS",
+  "grade": "DIRECT",
+  "refusal_record": "NONE",
+  "gates": {
+    "A": "PASS",
+    "V": "PASS",
+    "L": "PASS",
+    "R": "PASS",
+    "P": "PASS",
+    "M": "PASS",
+    "E": "PASS"
+  }
+}
